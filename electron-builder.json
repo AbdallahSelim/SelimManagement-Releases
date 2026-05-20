@@ -1,0 +1,54 @@
+{
+  "appId": "com.selimmanagement.desktop",
+  "productName": "Selim Management",
+  "copyright": "Copyright © 2026 Selim Management",
+  "directories": {
+    "output": "release",
+    "buildResources": "build"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "package.json"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "public/favicon.ico",
+    "artifactName": "${productName}-${version}-win-${arch}.${ext}"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": true,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Selim Management",
+    "installerIcon": "public/favicon.ico",
+    "uninstallerIcon": "public/favicon.ico"
+  },
+  "linux": {
+    "target": ["AppImage", "deb"],
+    "icon": "public/favicon.ico",
+    "category": "Office"
+  },
+  "mac": {
+    "target": ["dmg"],
+    "icon": "public/favicon.ico",
+    "category": "public.app-category.business"
+  },
+  "publish": {
+    "provider": "github",
+    "owner": "AbdallahSelim",
+    "repo": "SelimManagement-",
+    "releaseType": "release"
+  }
+}

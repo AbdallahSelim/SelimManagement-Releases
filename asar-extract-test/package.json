@@ -1,0 +1,23 @@
+{
+  "name": "erp-system",
+  "version": "1.0.0",
+  "description": "ERP System - Desktop and Mobile Application",
+  "type": "module",
+  "main": "electron/main.js",
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/cli": "^6.1.0",
+    "@capacitor/core": "^6.1.0",
+    "@capacitor/ios": "^6.1.0",
+    "@capacitor/splash-screen": "^6.0.0",
+    "@capacitor/status-bar": "^6.0.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "browser-image-compression": "^2.0.2",
+    "lucide-react": "^1.8.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.0",
+    "recharts": "^3.8.1",
+    "xlsx": "^0.18.5"
+  }
+}
